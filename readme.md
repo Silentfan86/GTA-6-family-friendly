@@ -1,6 +1,6 @@
 # GTA 6 family-friendly
 
-**Explore the world of GTA VI without the violence.** This story mode mod removes weapons, fights, blood, explosions, police chases and missions. What is left is a big, sunny open world to drive and wander around in.
+**Explore the world of GTA VI without the violence.** This story mode mod removes weapons, fights, blood, explosions, adult entertainment, police chases and missions. What is left is a big, sunny open world to drive and wander around in.
 
 **[Download the latest version](https://github.com/Silentfan86/GTA-6-family-friendly/releases/latest)** · [Deutsche Fassung](readme.de.md)
 
