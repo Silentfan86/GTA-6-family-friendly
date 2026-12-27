@@ -2,7 +2,7 @@
 
 **Die Welt von GTA VI erkunden, ganz ohne Gewalt.** Diese Mod für den Story-Modus entfernt Waffen, Kämpfe, Blut, Explosionen, Verfolgungsjagden mit der Polizei und Missionen. Übrig bleibt eine große, sonnige offene Welt zum Herumfahren und Entdecken.
 
-[English version](readme.md)
+**[Version 1.0 beta herunterladen](https://github.com/Silentfan86/GTA-6-family-friendly/raw/main/gta-6-family-friendly-1.0-beta.zip)** · [English version](readme.md)
 
 > **Version 1.0 beta.** Das meiste ist im Spiel getestet, aber noch nicht alles ausgiebig. Bitte sichere deine Spielstände und [melde, was nicht funktioniert](https://github.com/Silentfan86/GTA-6-family-friendly/issues).
 
@@ -50,7 +50,7 @@ Jede Funktion hat einen eigenen Schalter. Es sind 23, und alle sind von Anfang a
 1. Spiel schließen und **die Spielstände sichern**.
 2. Neben `vodka.exe` einen Ordner `mods` anlegen (bei Tequila: `tequila\mods`).
 3. `ViceHook.dll` und `ViceMenu.asi` hineinkopieren.
-4. Die Mod unter [Releases](https://github.com/Silentfan86/GTA-6-family-friendly/releases) herunterladen und `gta-6-family-friendly.asi` und `gta-6-family-friendly.ini` dazulegen.
+4. [gta-6-family-friendly-1.0-beta.zip](https://github.com/Silentfan86/GTA-6-family-friendly/raw/main/gta-6-family-friendly-1.0-beta.zip) herunterladen, entpacken und `gta-6-family-friendly.asi` und `gta-6-family-friendly.ini` dazulegen.
 5. Spiel wie gewohnt starten.
 
 Hat alles geklappt, steht in `mods\ViceHook.log` die Zeile `GTA 6 family-friendly 1.0 beta geladen`.
