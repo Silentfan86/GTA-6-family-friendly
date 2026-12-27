@@ -2,9 +2,9 @@
 
 **Die Welt von GTA VI erkunden, ganz ohne Gewalt.** Diese Mod für den Story-Modus entfernt Waffen, Kämpfe, Blut, Explosionen, Verfolgungsjagden mit der Polizei und Missionen. Übrig bleibt eine große, sonnige offene Welt zum Herumfahren und Entdecken.
 
-**[Version 1.0 beta herunterladen](https://github.com/Silentfan86/GTA-6-family-friendly/raw/main/gta-6-family-friendly-1.0-beta.zip)** · [English version](readme.md)
+**[Neueste Version herunterladen](https://github.com/Silentfan86/GTA-6-family-friendly/releases/latest)** · [English version](readme.md)
 
-> **Version 1.0 beta.** Das meiste ist im Spiel getestet, aber noch nicht alles ausgiebig. Bitte sichere deine Spielstände und [melde, was nicht funktioniert](https://github.com/Silentfan86/GTA-6-family-friendly/issues).
+> **Dies ist eine Beta-Version.** Das meiste ist im Spiel getestet, aber noch nicht alles ausgiebig. Bitte sichere deine Spielstände und [melde, was nicht funktioniert](https://github.com/Silentfan86/GTA-6-family-friendly/issues).
 
 > Nur für den Story-Modus. Dies ist ein inoffizielles Fanprojekt ohne Verbindung zu Rockstar Games oder Take-Two Interactive. Du brauchst dein eigenes Exemplar des Spiels. Bitte beachte: Das Spiel selbst ist für Erwachsene freigegeben. Die Mod entschärft es deutlich, kann aber nicht garantieren, dass jede Szene, jeder Dialog und jedes Plakat für Kinder geeignet ist.
 
@@ -53,10 +53,10 @@ Jede Funktion hat einen eigenen Schalter. Es sind 23, und alle sind von Anfang a
 1. Spiel schließen und **die Spielstände sichern**.
 2. Neben `vodka.exe` einen Ordner `mods` anlegen (bei Tequila: `tequila\mods`).
 3. `ViceHook.dll` und `ViceMenu.asi` hineinkopieren.
-4. [gta-6-family-friendly-1.0-beta.zip](https://github.com/Silentfan86/GTA-6-family-friendly/raw/main/gta-6-family-friendly-1.0-beta.zip) herunterladen, entpacken und `gta-6-family-friendly.asi` und `gta-6-family-friendly.ini` dazulegen.
+4. Die ZIP-Datei der [neuesten Version](https://github.com/Silentfan86/GTA-6-family-friendly/releases/latest) herunterladen, entpacken und `gta-6-family-friendly.asi` und `gta-6-family-friendly.ini` dazulegen.
 5. Spiel wie gewohnt starten.
 
-Hat alles geklappt, steht in `mods\ViceHook.log` die Zeile `GTA 6 family-friendly 1.0 beta geladen`.
+Hat alles geklappt, steht in `mods\ViceHook.log` eine Zeile mit `GTA 6 family-friendly`, der Versionsnummer und `geladen`.
 
 > **Deine Waffen werden gelöscht.** Die Mod entfernt auch die Waffen, die deine Figuren schon haben. Beim nächsten Speichern ist das endgültig. Wer sie behalten will (gesperrt, aber nicht gelöscht), trägt **vor** dem ersten Start `VorhandeneWaffenLoeschen=0` in die `.ini` ein.
 
