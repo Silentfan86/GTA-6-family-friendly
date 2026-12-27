@@ -30,6 +30,9 @@
 - **No carjacking:** occupied vehicles are off limits.
 - **Parked cars simply open:** no smashed windows, no alarm, no hotwiring.
 
+### Clean loading screens
+- **No weapons or nightclubs while loading:** 12 loading screens are replaced by others, and the armed characters on the title screen are hidden. This needs one [extra step](#loading-screens).
+
 ### Comfort
 - **Always noon with a clear sky**
 - **Quiet phone:** no ringing, notifications or incoming calls. You can still use it yourself.
@@ -57,7 +60,19 @@ If everything worked, `mods\ViceHook.log` contains the line `GTA 6 family-friend
 
 > **Your weapons will be deleted.** The mod removes the weapons your characters already own, and this becomes permanent the next time you save. To keep them (locked, but not deleted), set `VorhandeneWaffenLoeschen=0` in the `.ini` file **before** the first start.
 
-To update, replace only the `.asi` file. To uninstall, delete the `.asi` file. Your original game files are never modified.
+### Loading screens
+
+The mod doesn't contain any game files. A small script builds the new loading screens on your PC from your own copy of the game, using vicerpf, which comes with the ViceHook download (folder `vicerpf`).
+
+1. Copy the folder `loading-screens` from the download into your `mods` folder.
+2. Copy ViceHook's folder `vicerpf` into `loading-screens`. You can also skip this and drag `vicerpf.exe` into the window when asked.
+3. Close the game and double-click `prepare-loading-screens.bat`. It takes about a minute and needs 500 MB of free space for a moment.
+
+The script only reads your game files. It adds the folder `loose\gta-6-family-friendly` and, if it's missing, `vicerpf_mods.dll` to your `mods` folder. To undo it, delete `loose\gta-6-family-friendly`.
+
+### Updating and removing
+
+To update, replace only the `.asi` file. To uninstall, delete the `.asi` file and the folder `loose\gta-6-family-friendly`. Your original game files are never modified.
 
 ## Controls
 
@@ -72,7 +87,7 @@ The menu, messages and log are currently in German. Both keys and the size of th
 ## Good to know
 
 - Bug reports are welcome. Please attach `ViceHook.log`.
-- The game's loading screens are not changed, so some of them still show weapons or a nightclub.
+- Without the [loading screens step](#loading-screens), some of the game's loading screens still show weapons or a nightclub.
 - The story can't be played with this mod. A finished save works best, because most of the map and activities are already available.
 - Time stands still at noon, so in-game days don't pass. Switch this feature off if you need them to.
 
@@ -86,4 +101,5 @@ sh build.sh <path to the SDK folder from the ViceHook release>
 ## Credits
 
 - [ViceHook](https://github.com/0x000NULL/vicehook), including its SDK (MIT License)
+- [vicerpf](https://github.com/0x000NULL/vicerpf), which builds the loading screens (MIT License)
 - Native function names from the GTA VI NativeDB (CC BY 4.0)

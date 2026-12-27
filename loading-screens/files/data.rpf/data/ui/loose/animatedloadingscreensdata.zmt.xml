@@ -1,0 +1,220 @@
+<?xml version="1.0"?>
+<!-- GTA 6 family-friendly: 12 of the 36 loading screens (weapons, nightclubs) are replaced by others from the same list -->
+<_0x77363A5C type="_0x77363A5C" block="2">
+  <_0xC5DBC7E7>loading_screen_spinner</_0xC5DBC7E7>
+  <_0x8D5BDB8B n="36">
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_03</_0xBC2E14C4>
+      <_0x5BA02305 n="0" />
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_05</_0xBC2E14C4>
+      <_0x5BA02305 n="0" />
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_03</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>CAL</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_06</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x2913C629</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_05</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>donnie</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_06</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>KaT</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_07</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>mattia</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_09</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>kenton</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_09</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>linda</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_10</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>vicki</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_11</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>dunk</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_12</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0xC43A13C2</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_10</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>mendez</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_11</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x44DEAE83</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_15</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>wyman</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_12</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>drequan</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_15</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0xE72AF09F</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_20</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x909572CC</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_19</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x72835A4A</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_20</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0xC71DBE0E</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_21</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>raul</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_22</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x7E9BF9FD</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_23</_0xBC2E14C4>
+      <_0x5BA02305 n="2">
+        <Item>0x4840CA37</Item>
+        <Item>baelux</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_24</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>dwnply</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_25</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>karim</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_21</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>andrea</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_22</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x2C83E35C</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_28</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>valentina</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_29</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0xBAF5C37E</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_30</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x7DEB89E3</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_31</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x873C07C8</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_32</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>nate</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_33</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x3A5A51D5</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_34</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>raina</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_35</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>0x0F450ED3</Item>
+      </_0x5BA02305>
+    </Item>
+    <Item type="_0xA9305E71">
+      <_0xBC2E14C4>loading_screen_24</_0xBC2E14C4>
+      <_0x5BA02305 n="1">
+        <Item>dardan</Item>
+      </_0x5BA02305>
+    </Item>
+  </_0x8D5BDB8B>
+</_0x77363A5C>
